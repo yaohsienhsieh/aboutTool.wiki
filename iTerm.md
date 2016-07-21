@@ -26,6 +26,6 @@ Command + Shift + M標記命令
 
 Command + Shift + J回到標記處 結合上個快捷鍵使用
 
-#喜歡的主題：
+###喜歡的主題：
 
 honukai-iterm-zsh-master
