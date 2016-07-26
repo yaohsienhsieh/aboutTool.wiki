@@ -5,5 +5,10 @@ command + -    縮小字
 
 OS X:cmd+shift+p
 
+
+###相關資源：
+官方網站：
+[Anaconda Python IDE](http://damnwidget.github.io/anaconda/anaconda_settings/)
+
 簡易教學：
 [安裝 Anaconda設定 Anaconda  使用 Anaconda 自動帶入函式參數](http://ephrain.pixnet.net/blog/post/59824105-%5Bsublime-text%5D-使用-anaconda-套件輔助-python-程式開)
